@@ -1,10 +1,11 @@
-# Patent + No Claude License 1.0
+# Patent and Attribution License with Anthropic Exclusion 1.0
 
-This source-available license gives eligible recipients broad copyright
-permissions and an express patent grant. It excludes Anthropic, PBC, its
-affiliates, and parties acting on their behalf from both grants.
+A source-available license based on [Apache-2.0](https://www.apache.org/licenses/LICENSE-2.0),
+with an exclusion for Anthropic, its affiliates and successors, and parties
+acting on their behalf. Eligible recipients receive broad copyright permissions
+and an express patent grant.
 
-[Full license text](LICENSE) · [Version 1.0 release](https://github.com/fangbm/patent-no-claude-license/releases/tag/v1.0.0)
+[Full license text](LICENSE) · [Version 1.0 release](https://github.com/fangbm/patent-no-claude-license/releases/tag/v1.0.1)
 
 ## What the terms cover
 
@@ -22,7 +23,7 @@ affiliates, and parties acting on their behalf from both grants.
 
 ## Adopt it in a project
 
-1. Copy the [versioned license text](https://github.com/fangbm/patent-no-claude-license/blob/v1.0.0/LICENSE)
+1. Copy the [versioned license text](https://github.com/fangbm/patent-no-claude-license/blob/v1.0.1/LICENSE)
    into your project as `LICENSE` and fill in your own copyright year and name.
 2. Identify the material covered by the license in your README or source
    headers. Apply it to material you own or have authority to relicense. Include
@@ -47,9 +48,10 @@ offered option on its own terms.
 The patent grant, patent-litigation termination, and attribution provisions
 draw on the structure of [Apache License 2.0](https://www.apache.org/licenses/LICENSE-2.0).
 The exclusion takes inspiration from [MITNC-1.0](https://github.com/the-shop/mitnc).
-This project uses its own license name and custom identifier. The exclusion
-places the license outside the [Open Source Definition](https://opensource.org/osd).
+Version 1.0 was first published as **Patent + No Claude License**. Both names
+refer to the terms identified by `LicenseRef-Patent-No-Claude-1.0`. The
+exclusion places the license outside the [Open Source Definition](https://opensource.org/osd).
 
 The permission at the end of [LICENSE](LICENSE) allows reuse of the license
 text as a template. The repository's other original content is distributed
-under the Patent + No Claude License 1.0.
+under the Patent and Attribution License with Anthropic Exclusion 1.0.
