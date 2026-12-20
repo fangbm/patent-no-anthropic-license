@@ -1,6 +1,6 @@
 Patent and Attribution License with Anthropic Exclusion
 Version 1.0
-SPDX-License-Identifier: LicenseRef-Patent-No-Claude-1.0
+SPDX-License-Identifier: LicenseRef-Patent-No-Anthropic-1.0
 
 Copyright (c) 2026 fangbm
 
@@ -64,7 +64,7 @@ as a whole, provided you comply with these conditions and those terms preserve
 the restrictions on the covered material. Separately licensed material remains
 subject to the terms applicable to that material.
 
-5. No Claude
+5. Anthropic Exclusion
 
 No grant in this license extends to an Excluded Party. Each Licensor expressly
 reserves its rights against Excluded Parties with respect to use of the Work,
