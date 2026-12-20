@@ -1,6 +1,6 @@
 Patent and Attribution License with Anthropic Exclusion
-Version 1.0
-SPDX-License-Identifier: LicenseRef-Patent-No-Anthropic-1.0
+Version 1.1
+SPDX-License-Identifier: LicenseRef-Patent-No-Anthropic-1.1
 
 Copyright (c) 2026 fangbm
 
@@ -12,14 +12,41 @@ submitted for inclusion in the Work by a person authorized to submit it. A
 "Licensor" is the copyright holder applying this license or a contributor
 licensing an incorporated Contribution on these terms.
 
-An "Excluded Party" is Anthropic, PBC, its successors, or an entity that directly
-or indirectly controls, is controlled by, or shares a controlling entity with
-Anthropic, PBC or a successor. Control means power to direct an entity's
-management or policies, including through ownership or contract. An Excluded
-Party also includes any person or entity acting for or on behalf of any of the
-foregoing, but only when acting in that capacity. Activity carried out through
-a model, crawler, product, service, or other system operated for an Excluded
-Party is treated as activity of that party when carried out on its behalf.
+An "Excluded Party" is any person or entity described in paragraphs (a)
+through (c). Paragraph (d) describes how activity through automated systems
+is attributed to an Excluded Party.
+
+(a) Anthropic and successors. Anthropic, PBC, any legal successor to it,
+    and any entity that succeeds to its AI model or services business are
+    Excluded Parties. An assignee of Anthropic, PBC or such a successor
+    is included to the extent it acts in connection with the rights or
+    operations assigned to it.
+
+(b) Affiliates. An entity is included if it controls Anthropic, PBC or a
+    successor identified in paragraph (a), is controlled by either, or
+    shares a controller with either. One entity controls another if it
+    holds, directly or indirectly, more than half of the other's voting
+    power or has the authority to direct its management or policies,
+    whether through ownership, contract, or other means.
+
+(c) Representatives. Officers, directors, employees, contractors,
+    subcontractors, agents, and any other persons or entities are included
+    to the extent they act on behalf of or at the direction of a party
+    covered by paragraph (a) or (b), including through an intermediary.
+
+(d) Automated activity. Handling of the Work by a system that an Excluded
+    Party owns, operates, or controls is attributed to that party when the
+    system performs the activity for that party's benefit. The same rule
+    applies when another person operates the system on that party's behalf
+    or at its direction. Systems covered by this rule include web crawlers,
+    scrapers, model-training and post-training pipelines, distillation and
+    evaluation systems, public products and APIs, and internal research
+    models.
+
+For a recipient using tools or services for its own purposes, status under
+paragraphs (a) through (c) depends on the recipient's own relationships and
+conduct. Section 5 governs any provision of the Work to an Excluded Party
+through those tools or services.
 
 2. Copyright permission
 
