@@ -1,56 +1,102 @@
-# Patent and Attribution License with Anthropic Exclusion 1.0
+# Patent and Attribution License with Anthropic Exclusion (PALAE-1.0)
 
-A source-available license based on [Apache-2.0](https://www.apache.org/licenses/LICENSE-2.0),
-with an exclusion for Anthropic, its affiliates and successors, and parties
-acting on their behalf. Eligible recipients receive broad copyright permissions
-and an express patent grant. The short name is **PALAE-1.0**.
+[![License PALAE-1.0](https://img.shields.io/badge/License-PALAE--1.0-red.svg)](https://github.com/fangbm/patent-no-anthropic-license/blob/v1.0.2/LICENSE)
 
-[Full license text](LICENSE) · [Version 1.0 release](https://github.com/fangbm/patent-no-anthropic-license/releases/tag/v1.0.2)
+**A source-available license based on Apache-2.0, with an explicit exclusion for Anthropic and related parties.**
 
-## What the terms cover
+Eligible recipients can use, modify, and redistribute covered material,
+including commercially. PALAE-1.0 includes an express patent grant and
+requires redistributors to preserve applicable notices.
 
-- **Copyright.** Eligible recipients may use, modify, sublicense, and distribute
-  covered material, including commercially, subject to the license conditions.
-- **Patents.** The grant covers certain claims that licensors can license and
-  that are necessarily infringed by their contributions. The patent grant for
-  the Work terminates for a recipient who files a patent claim alleging
-  infringement by the Work or an incorporated contribution.
-- **Anthropic exclusion.** The terms withhold both grants from excluded parties, restrict
-  downstream transfers to them, and reserve applicable text and data mining
-  rights against them. The legal effect of a reservation depends on applicable
-  law and how the rights holder communicates it. See
-  [Article 4 of Directive (EU) 2019/790](https://eur-lex.europa.eu/eli/dir/2019/790/oj/eng).
+[License text](LICENSE) · [Download LICENSE](https://github.com/fangbm/patent-no-anthropic-license/releases/download/v1.0.2/LICENSE) · [Release](https://github.com/fangbm/patent-no-anthropic-license/releases/tag/v1.0.2)
 
-## Adopt it in a project
+## Why PALAE-1.0 exists
 
-1. Copy the [versioned license text](https://github.com/fangbm/patent-no-anthropic-license/blob/v1.0.2/LICENSE)
-   into your project as `LICENSE` and fill in your own copyright year and name.
-2. Identify the material covered by the license in your README or source
-   headers. Apply it to material you own or have authority to relicense. Include
-   existing third-party license and attribution notices where they apply.
-3. Update your package metadata using the convention for your ecosystem.
+Project maintainers who want to withhold permission from Anthropic can still
+give eligible recipients broad permissions and an express patent grant.
+The patent and notice provisions draw on [Apache-2.0](https://www.apache.org/licenses/LICENSE-2.0).
+The targeted exclusion draws on [MITNC-1.0](https://github.com/the-shop/mitnc).
 
-For source headers and metadata that accept custom SPDX identifiers, use
-`LicenseRef-Patent-No-Anthropic-1.0`. Ship the full license text with the identifier.
+## What PALAE-1.0 covers
 
-| Ecosystem | Package metadata |
-| --- | --- |
-| Rust | Use `license-file = "LICENSE"` in `Cargo.toml` in place of the package's `license` field. |
-| npm | Set `"license": "SEE LICENSE IN LICENSE"` in `package.json`. |
-| Python with PEP 639 | Set `license = "LicenseRef-Patent-No-Anthropic-1.0"` and `license-files = ["LICENSE"]` in `[project]`. |
+- **Permissions.** Eligible recipients can copy, modify, distribute, sell
+  copies of, and sublicense the covered work. Redistributions carry the
+  license, applicable notices, and the Anthropic exclusion.
+- **Patents.** The grant covers licensable claims necessarily infringed by
+  a licensor's contribution alone or as incorporated into the work. Filing
+  a claim that the work or an incorporated contribution infringes a patent
+  terminates the patent grant for that work.
+- **Excluded parties.** The copyright and patent grants exclude Anthropic,
+  PBC, its affiliates and successors, and parties acting on their behalf.
+  Section 5 bars sublicensing to them and knowingly providing covered
+  material to them. It also reserves applicable rights against their text
+  and data mining and related uses, including model training and
+  evaluation. [License, sections 1 and 5](LICENSE)
+- **Independent use.** Eligible recipients can choose their own tools for
+  their own purposes, subject to the terms on providing the work to
+  excluded parties. [License, section 5](LICENSE)
 
-Existing grants on earlier releases continue under the terms under which they
-were made. For dual-licensed projects, recipients can use any independently
-offered option on its own terms.
+## Adopt PALAE-1.0
 
-## Origins
+### 1. Add the license
 
-The patent grant, patent-litigation termination, and attribution provisions
-draw on the structure of [Apache License 2.0](https://www.apache.org/licenses/LICENSE-2.0).
-The exclusion takes inspiration from [MITNC-1.0](https://github.com/the-shop/mitnc).
-The exclusion places the license outside the
-[Open Source Definition](https://opensource.org/osd).
+Copy the [versioned license text](https://github.com/fangbm/patent-no-anthropic-license/blob/v1.0.2/LICENSE)
+to the root of your project as `LICENSE`. Set the copyright year and holder
+for your work and identify which material the license covers. Retain any
+third-party licenses and notices that apply.
 
-The permission at the end of [LICENSE](LICENSE) allows reuse of the license
-text as a template. The repository's other original content is distributed
-under the Patent and Attribution License with Anthropic Exclusion 1.0.
+### 2. Set package metadata
+
+Use `LicenseRef-Patent-No-Anthropic-1.0` in source headers and metadata that
+accept custom SPDX identifiers. Include the full license text with your
+distribution. [SPDX license expressions](https://spdx.github.io/spdx-spec/v3.0.1/annexes/SPDX-license-expressions/)
+
+**npm** (`package.json`)
+
+```json
+{
+  "license": "SEE LICENSE IN LICENSE"
+}
+```
+
+**Rust** (`Cargo.toml`)
+
+Replace the package's `license` field with the following field in `[package]`.
+The path is relative to the manifest. [Cargo manifest reference](https://doc.rust-lang.org/cargo/reference/manifest.html#the-license-and-license-file-fields)
+
+```toml
+license-file = "LICENSE"
+```
+
+**Python** (`pyproject.toml`, with a PEP 639-compatible build backend)
+
+Set these keys in `[project]`. [Python packaging specification](https://packaging.python.org/en/latest/specifications/license-expression/)
+
+```toml
+license = "LicenseRef-Patent-No-Anthropic-1.0"
+license-files = ["LICENSE"]
+```
+
+### 3. Add a badge (optional)
+
+```markdown
+[![License PALAE-1.0](https://img.shields.io/badge/License-PALAE--1.0-red.svg)](https://github.com/fangbm/patent-no-anthropic-license/blob/v1.0.2/LICENSE)
+```
+
+## Licensing notes
+
+- **Source availability.** The targeted exclusion places PALAE-1.0 outside
+  the Open Source Definition. [Open Source Initiative](https://opensource.org/osd)
+- **Relicensing.** Apply PALAE-1.0 to material you own or have permission
+  to relicense. Earlier releases remain available under their existing
+  grants. In a project with multiple licensing options, recipients may
+  choose any option offered as an independent grant.
+- **Text and data mining.** Section 5 reserves rights where applicable law
+  allows. The legal effect depends on how the rights holder communicates
+  that reservation. Site operators can separately publish crawler
+  preferences in their own site's `robots.txt`. [EU Directive 2019/790, article 4](https://eur-lex.europa.eu/eli/dir/2019/790/oj/eng)
+
+## License
+
+The [license text](LICENSE) grants permission to reuse it as a template.
+The other original material in this repository is available under PALAE-1.0.
